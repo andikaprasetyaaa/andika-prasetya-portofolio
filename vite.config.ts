@@ -9,11 +9,12 @@ export default defineConfig({
   },
   build: {
     chunkSizeWarningLimit: 1000,
+    // public/ only holds the pictures and music of the old GTA site (gta.html), which is no longer published
+    copyPublicDir: false,
     rollupOptions: {
       output: {
         manualChunks: {
-          three: ['three', '@react-three/fiber', '@react-three/drei'],
-          motion: ['framer-motion'],
+          three: ['three'],
         },
       },
     },

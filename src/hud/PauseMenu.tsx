@@ -103,7 +103,7 @@ export const PauseMenu: React.FC = () => {
   const links = [
     { label: 'EMAIL', value: PROFILE.email, href: `mailto:${PROFILE.email}`, icon: Mail, external: false },
     { label: 'GITHUB', value: 'github.com/andikaprasetyaaa', href: PROFILE.githubUrl, icon: Github, external: true },
-    { label: 'LINKEDIN', value: 'linkedin.com/in/andikaprasetya', href: PROFILE.linkedinUrl, icon: Linkedin, external: true },
+    { label: 'LINKEDIN', value: 'linkedin.com/in/andikaprasetya28', href: PROFILE.linkedinUrl, icon: Linkedin, external: true },
     { label: 'RESUME', value: 'CV Dossier [Google Drive]', href: PROFILE.cvUrl, icon: FileText, external: true },
   ];
 

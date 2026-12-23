@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers Builds runs `npm run build` and then `npx wrangler deploy` on every push to main.
+  // The domain is managed in the Cloudflare dashboard, so it is left out here on purpose.
+  "name": "andika-prasetya-portofolio",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

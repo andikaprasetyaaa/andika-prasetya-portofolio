@@ -60,9 +60,21 @@ npm run preview
 
 ---
 
+## 🚀 Deployment
+
+Every push to `main` is type-checked, built and published to [andikaprasetya.site](https://andikaprasetya.site) by Cloudflare Workers Builds (Worker `andika-prasetya-portofolio`, settings in `wrangler.jsonc`).
+
+```bash
+git add -A
+git commit -m "what changed"
+git push origin main
+```
+
+---
+
 ## 📬 Contact Transmission
 
 - **Developer**: I Putu Andika Prasetya
 - **Email**: [andikaprasetyaa@gmail.com](mailto:andikaprasetyaa@gmail.com)
 - **GitHub**: [github.com/andikaprasetyaaa](https://github.com/andikaprasetyaaa)
-- **LinkedIn**: [linkedin.com/in/andikaprasetya](https://www.linkedin.com/in/andikaprasetya)
+- **LinkedIn**: [linkedin.com/in/andikaprasetya28](https://www.linkedin.com/in/andikaprasetya28)

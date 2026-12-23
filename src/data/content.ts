@@ -69,7 +69,7 @@ export const PROFILE = {
   email: 'andikaprasetyaa@gmail.com',
   cvUrl: 'https://drive.google.com/file/d/1ds1m5DI1xfXoVL6_EQa2WoXo65RanzeZ/view?usp=sharing',
   githubUrl: 'https://github.com/andikaprasetyaaa',
-  linkedinUrl: 'https://linkedin.com/in/andikaprasetya',
+  linkedinUrl: 'https://www.linkedin.com/in/andikaprasetya28',
   repoUrl: 'https://github.com/andikaprasetyaaa/andika-prasetya-portofolio',
   domain: 'andikaprasetya.dev',
   location: 'Gianyar, Bali, Indonesia · UTC+8 · Remote Worldwide',
@@ -253,8 +253,8 @@ export const CONTACT = {
     {
       id: '02',
       title: 'LinkedIn',
-      handle: 'linkedin.com/in/andikaprasetya',
-      href: 'https://linkedin.com/in/andikaprasetya',
+      handle: 'linkedin.com/in/andikaprasetya28',
+      href: 'https://www.linkedin.com/in/andikaprasetya28',
       icon: 'linkedin' as ChannelIcon,
     },
     {
