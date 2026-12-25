@@ -3,26 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#050203" />
-    <meta name="color-scheme" content="dark" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='32' fill='%23080304'/><path d='M8 44C22 44 20 20 32 20s10 24 24 24' fill='none' stroke='%23ff4a26' stroke-width='6' stroke-linecap='round'/></svg>" />
-    <title>I Putu Andika Prasetya — AI Engineer &amp; Automation Specialist</title>
-    <meta name="description" content="Portfolio of I Putu Andika Prasetya — AI Engineer, Machine Learning, and Data Engineering Specialist. NLP, GraphRAG, autonomous agentic workflows." />
+    <meta name="theme-color" content="#17152B" />
+    <title>Andika Prasetya, AI engineer</title>
+    <meta name="description" content="Stopping human slop with automation. Ten projects in language models, search, automation and data, by an AI engineer in Klungkung, Bali." />
+    <link rel="canonical" href="https://andikaprasetya.site/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="I Putu Andika Prasetya — AI Engineer &amp; Automation Specialist" />
-    <meta property="og:description" content="AI Engineer, Machine Learning, and Data Engineering Specialist. NLP, GraphRAG, autonomous agentic workflows." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..125,400..700&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
+    <meta property="og:url" content="https://andikaprasetya.site/" />
+    <meta property="og:title" content="Andika Prasetya, AI engineer" />
+    <meta property="og:description" content="Stopping human slop with automation. Ten projects in language models, search, automation and data, by an AI engineer in Klungkung, Bali." />
+    <meta property="og:image" content="https://andikaprasetya.site/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/src/stopper/media/icon-96.png" />
+    <link rel="apple-touch-icon" href="/src/stopper/media/icon-180.png" />
+    <link rel="preload" as="font" type="font/woff2" href="/src/stopper/fonts/gasoek.woff2" crossorigin />
+    <link rel="stylesheet" href="/src/stopper/style.css" />
+    <style>
+      #load { position: fixed; inset: 0; z-index: 50; background: #17152B; color: #FFF6E4; transition: opacity .35s ease .05s, visibility 0s .4s; --s: 4px; }
+      .ready #load { opacity: 0; visibility: hidden; pointer-events: none; }
+      #load i { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); display: grid; grid-template-columns: repeat(10, calc(var(--s) * 30)); }
+      #load u { height: calc(var(--s) * 30); background: url(/src/stopper/media/lamps.webp) calc(var(--k) * 100% / 9) 50% / 1000% 100%; image-rendering: pixelated; filter: grayscale(1) brightness(.24); -webkit-mask: radial-gradient(circle, #000 41%, transparent 49%) 0 0 / var(--s) var(--s); mask: radial-gradient(circle, #000 41%, transparent 49%) 0 0 / var(--s) var(--s); }
+      #load u.on { filter: none; }
+      #load b { position: absolute; left: 2.4vw; bottom: 1vw; font: 400 min(19vw, 30vh)/.9 Gasoek, "Arial Black", sans-serif; letter-spacing: -.01em; }
+      #load p { position: absolute; right: 2.6vw; bottom: 2.6vw; margin: 0; font: 500 15px/1.3 Golos, Arial, sans-serif; text-align: right; }
+      @media (max-width: 1240px) { #load { --s: 3px; } }
+      @media (max-width: 920px) { #load { --s: 2px; } }
+      @media (max-aspect-ratio: 85/100) { #load i { grid-template-columns: repeat(5, calc(var(--s) * 30)); row-gap: 22px; } #load b { font-size: 34vw; left: 18px; bottom: 26px; } #load p { left: 20px; right: auto; bottom: calc(33vw + 26px); text-align: left; } }
+      @media (min-width: 560px) and (max-aspect-ratio: 85/100) { #load { --s: 4px; } }
+    </style>
+    <noscript><style>
+      html:root #load, html:root #press, html:root #rail, html:root #sound, html:root .note, html:root #log .pin > .hand { display: none !important; }
+      html:root #top { position: absolute; }
+      html:root .pin, html:root #works article, html:root .feed, html:root .paper, html:root #log h2 { position: static !important; height: auto !important; transform: none !important; overflow: visible; }
+      html:root #works { height: auto; }
+      html:root #works article { visibility: visible; width: auto; padding: 56px var(--pad); background: var(--wall); }
+      html:root #works article > *, html:root .row span { opacity: 1 !important; transform: none !important; }
+      html:root #works article > * { max-width: 40em; }
+      html:root #works h2 { font-size: min(11vw, 84px); max-width: none; }
+      html:root #log { background: #FF9CC4; padding: 56px var(--pad); }
+      html:root .paper { width: auto; max-width: 420px; margin-top: 36px; }
+      html:root #collab { background: #EE3B2B; }
+      @media (min-width: 1000px) and (min-height: 561px) { html:root .still { display: block; position: absolute; right: 4vw; top: 96px; width: auto; height: min(78vh, 50vw); } }
+    </style></noscript>
   </head>
   <body>
-    <div id="story"></div>
-    <noscript>
-      <div style="padding: 3rem 1.5rem; font-family: system-ui, sans-serif">
-        <h1>I Putu Andika Prasetya — AI Engineer &amp; Automation Specialist</h1>
-        <p>This portfolio is an interactive story and needs JavaScript. You can still reach me by <a href="mailto:andikaprasetyaa@gmail.com"><u>email</u></a>, on <a href="https://www.linkedin.com/in/andikaprasetya28"><u>LinkedIn</u></a> or on <a href="https://github.com/andikaprasetyaaa"><u>GitHub</u></a>.</p>
-      </div>
-    </noscript>
-    <script type="module" src="/src/story/main.tsx"></script>
+    <div id="load" role="status" aria-label="Loading"><i aria-hidden="true"><!--lamps--></i><p>Warming up the machine</p><b aria-hidden="true">000</b></div>
+    <div id="probe" aria-hidden="true"></div>
+    <!--page-->
+    <script type="module" src="/src/stopper/main.ts"></script>
   </body>
 </html>

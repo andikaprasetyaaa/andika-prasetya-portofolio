@@ -1,80 +1,67 @@
-# 🎮 I Putu Andika Prasetya — Terraria Pixel World Developer Portfolio
+# Andika Prasetya
 
-An interactive, subterranean excavation developer portfolio inspired by **Terraria**, crafted with **React 18**, **TypeScript**, **Tailwind CSS**, and **Vite**.
+The source of [andikaprasetya.site](https://andikaprasetya.site): a yellow machine with one red button that stops slop. Ten projects are its cartridges, four stations of work and study come out of it as a printed slip.
 
-![Terraria Developer Portfolio](public/video/terraria_day.mp4)
+![A yellow machine with a STOP button, a pink blob hanging over its screen, and the words "Stopping human slop with automation."](static/og.jpg)
 
----
-
-## 🌟 Highlights & Key Features
-
-- **🏔️ Authentic Looping Terraria Video Background**:
-  - Live MP4 video dynamic day & night surface biome backdrop.
-- **🌓 Global Day / Night Cycle**:
-  - Fully synchronised theme changing across all subterranean layers, typography, HUDs, and ambient color palettes.
-- **🎵 Authentic Terraria OST Jukebox**:
-  - Background audio playback for Day and Night themes with Web Audio API synthesized chiptune SFX for pickaxe clicks, pickups, and terminal commands.
-- **⛏️ 6 Subterranean Depth Strata**:
-  - **Stratum 00 (Surface, +120m)**: Overworld horizon with quick dispatch actions and altitude readout.
-  - **Stratum 01 (Topsoil, 000m to -80m)**: Subsurface lithostratigraphy core extraction and telemetry meters.
-  - **Stratum 02 (Subterranean Research Labs, -80m to -320m)**: Real excavated GitHub projects with interactive blueprint modals and live repository metrics.
-  - **Stratum 03 (Lithosphere Conduits, -380m)**: Technical taxonomy, distributed databases, streaming protocols, and AI pipelines.
-  - **Stratum 04 (Subterranean Biome Career Logs, -720m)**: Verified career milestones, including AI Automation Specialist (PT In Fashion), Data Analyst (PT Indo Apps Solusindo), and Android Developer (Bangkit Academy 2024).
-  - **Stratum 05 (Obsidian Core, -1250m)**: Interactive retro CLI terminal (`andika_core_shell_v2`) with command parser and direct email dispatch conduits.
-- **🛡️ Retro CRT Error Boundary**:
-  - Protected root rendering with automatic subterranean breach detection.
-
----
-
-## 🛠️ Tech Stack
-
-- **Framework**: React 18 + Vite 6 + TypeScript
-- **Styling**: Tailwind CSS with custom Terraria pixel color tokens and retro typography (`Press Start 2P`, `Silkscreen`, `JetBrains Mono`)
-- **Audio Engine**: HTML5 Audio + Web Audio API Oscillator synthesizer
-- **Icons**: Lucide React + Material Symbols Outlined
-- **VFX**: Canvas Confetti for terminal celebrations and interactive achievements
-
----
-
-## 💻 Local Development
+## Run it
 
 ```bash
-# Clone the repository
-git clone https://github.com/andikaprasetyaaa/andika-prasetya-portofolio.git
-
-# Enter project directory
-cd andika-prasetya-portofolio
-
-# Install dependencies
 npm install
-
-# Run local development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
+npm run dev       # http://localhost:3000
+npm run build     # type check, then the finished site in dist/
+npm run preview   # look at the finished site
 ```
 
----
+## Where the pictures come from
 
-## 🚀 Deployment
-
-Every push to `main` is type-checked, built and published to [andikaprasetya.site](https://andikaprasetya.site) by Cloudflare Workers Builds (Worker `andika-prasetya-portofolio`, settings in `wrangler.jsonc`).
+Nothing here was downloaded or sculpted by hand. The machine, Slop, the ten toys and the ten films are Python scripts in [`blender/stopper/`](blender/stopper), and Blender works them out on the command line:
 
 ```bash
-git add -A
-git commit -m "what changed"
-git push origin main
+npm run render              # everything that is missing
+npm run render -- machine   # one part again: toys, films, goo, machine or share
 ```
 
----
+You need Blender 5.2 or newer, Google Chrome and Node 24. The finished pictures are part of the repository, so the site builds without any of this.
 
-## 📬 Contact Transmission
+| Script | What it makes |
+| --- | --- |
+| `machine.py`, `slop.py` | the machine and the pink one |
+| `export.py` | the machine for the browser: its light painted on, its points packed |
+| `toys.py` | one toy for each project, and a three second film in which it stops Slop |
+| `goo.py` | the melting word on the first page |
+| `decals.mjs`, `labels.mjs` | prints, stickers and the ten cartridge labels |
+| `share.mjs`, `icon.py` | the picture for shared links and the icon in the browser tab |
+| `pack.py` | AVIF and WebP in the sizes the site asks for |
 
-- **Developer**: I Putu Andika Prasetya
-- **Email**: [andikaprasetyaa@gmail.com](mailto:andikaprasetyaa@gmail.com)
-- **GitHub**: [github.com/andikaprasetyaaa](https://github.com/andikaprasetyaaa)
-- **LinkedIn**: [linkedin.com/in/andikaprasetya28](https://www.linkedin.com/in/andikaprasetya28)
+## Why it runs on an old phone
+
+- The light was worked out in Blender. The phone only moves about 20,000 triangles and looks up what the shiny parts reflect.
+- The first visit loads about half a megabyte. Films (50 to 120 KB each) come one at a time, and only for the project you stop at.
+- When a device cannot keep up, the machine is drawn with fewer pixels, not with fewer frames.
+- Without WebGL, or when the browser takes the graphics away, pictures stand in the same places. Without JavaScript the page is still there to read.
+- Whoever asked their device for less motion gets a page that stands still.
+- Sound is off until you switch it on. It is made while it plays, so there is no file to load.
+- No framework and no 3D library: about 20 KB of script.
+
+## Folders
+
+```
+src/stopper/       the site: texts (content.ts), page (page.ts), machine (stage.ts), its screen (led.ts), sounds, pictures (media/)
+blender/stopper/   the scripts that make the pictures
+static/            files that are published as they are
+```
+
+Older versions of the site are still in the repository, but they are not published.
+
+## Publishing
+
+Every push to `main` is built and published by Cloudflare Workers Builds (`wrangler.jsonc`).
+
+## Typefaces
+
+Gasoek One, Caveat Brush, Golos Text and Sometype Mono, all under the [SIL Open Font License](src/stopper/fonts/OFL.txt).
+
+## Contact
+
+[Email](mailto:andikaprasetyaa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/andikaprasetya28) · [GitHub](https://github.com/andikaprasetyaaa)
